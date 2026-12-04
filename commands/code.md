@@ -1,3 +1,8 @@
+视频地址： `https://youtu.be/p4J8rEOBcWQ?si=ej0whZAP3Qndmyts`
+
+[![YouTube 视频演示](https://img.youtube.com/vi/p4J8rEOBcWQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=p4J8rEOBcWQ)
+
+
 ## **1. Kaggle 官方网站**
 
 [https://www.kaggle.com/](https://www.kaggle.com/?utm_source=chatgpt.com)
