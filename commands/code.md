@@ -1,6 +1,12 @@
-视频地址： `https://youtu.be/p4J8rEOBcWQ?si=ej0whZAP3Qndmyts`
+## 🎬 视频演示
 
-[![YouTube 视频演示](https://img.youtube.com/vi/p4J8rEOBcWQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=p4J8rEOBcWQ)
+点击下方封面观看完整教程：
+
+[![Watch Video](https://img.youtube.com/vi/p4J8rEOBcWQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=p4J8rEOBcWQ)
+
+[▶ 点击观看完整视频](https://www.youtube.com/watch?v=p4J8rEOBcWQ)
+
+
 
 
 ## **1. Kaggle 官方网站**
